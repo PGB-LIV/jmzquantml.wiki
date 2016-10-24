@@ -1,3 +1,4 @@
+###Using the API    Example2: MzQuantMLModifier
     package uk.ac.liv.jmzquantmlexample;
 
     /** * An example class showing how to use jmzQuantML to modify an existing mzQuantML file 
